@@ -107,15 +107,17 @@ export default function Projects() {
 												<span>Case study</span>
 											</a>
 										)}
-										<Link 
-											href={project.demo} 
-											target="_blank" 
-											rel="noopener noreferrer"
-											className="flex items-center gap-2 text-primary hover:bg-primary hover:text-white rounded-lg px-2 py-2 transition-colors"
-										>
-											<ExternalLink  className="w-4 h-4" />
-											<span>{project.demoLabel ?? "Demo"}</span>
-										</Link>
+										{project.demo && (
+											<Link
+												href={project.demo}
+												target="_blank"
+												rel="noopener noreferrer"
+												className="flex items-center gap-2 text-primary hover:bg-primary hover:text-white rounded-lg px-2 py-2 transition-colors"
+											>
+												<ExternalLink  className="w-4 h-4" />
+												<span>{project.demoLabel ?? "Demo"}</span>
+											</Link>
+										)}
 									</div>
 								</div>
 							</motion.div>

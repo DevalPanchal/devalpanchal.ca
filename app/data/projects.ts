@@ -16,8 +16,21 @@ export const projects = [
 		demoLabel: "App Store",
 		caseStudy: "#virtus",
 		descriptionBullets: [
-			"Earned a 5-star App Store rating and 3,500+ impressions, with the architecture, RevenueCat subscription billing, and release pipeline engineered end to end",
-			"Kept the app crash-free while shipping updates through EAS and App Store review, guided by Sentry error data, PostHog analytics, and user-reported issues",
+			"Earned a 5-star App Store rating and 4,500+ impressions, with the local-first architecture, subscription infrastructure, and release pipeline engineered end to end",
+			"Maintained 100% crash-free sessions by monitoring Sentry telemetry and PostHog usage patterns, shipping iterative updates through Expo Application Services",
+		]
+	},
+	{
+		title: "Self-Learning Chess Bot",
+		description:
+			"A chess engine that learns entirely by playing against itself. A residual neural network guides a Monte Carlo Tree Search, and every game it plays becomes training data for the next version of itself. It's built in Python and PyTorch, runs on an AMD GPU with ROCm, and comes with a live board viewer, a training dashboard and a mode that analyzes any position you give it.",
+		image: "/images/chess_bot.jpg",
+		technologies: ["Python", "PyTorch", "ROCm", "MCTS"],
+		github: "https://github.com/DevalPanchal/chess-bot",
+		descriptionBullets: [
+			"Built a self-play training loop where a residual neural network guides Monte Carlo Tree Search, and every game becomes training data for the next version",
+			"Trained on an AMD GPU with PyTorch and ROCm",
+			"Added a live board viewer, a training dashboard, and an analysis mode that evaluates any given position",
 		]
 	},
 	{

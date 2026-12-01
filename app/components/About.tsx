@@ -50,9 +50,9 @@ export default function About() {
 						</div>
 
 						<p className="text-lg leading-relaxed text-pretty">
-							I&apos;m a software developer at Ontario Power Generation, where I build FastAPI and .NET platforms
+							I&apos;m a software engineer at Ontario Power Generation, where I build FastAPI and .NET platforms
 							that have saved the business over $1M a year in overtime and licensing. Before that I was a data engineer
-							tuning SQL Server pipelines, and a research developer turning AI prototypes into tools published at
+							tuning SQL Server pipelines, and a research engineer turning AI prototypes into tools published at
 							ACM UIST and ACL BEA. On the side, I designed, built, and shipped{" "}
 							<a href="#virtus" className="font-medium text-primary underline-offset-4 hover:underline focus-visible:underline">
 								Virtus

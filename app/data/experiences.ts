@@ -6,14 +6,15 @@ export const CAREER_START = new Date("2021-05-01T00:00:00-04:00");
 export const experiences = [
 	{
 		company: "Ontario Power Generation",
-		position: "Software Developer",
+		position: "Software Engineer",
 		period: "Aug 2024 - Present",
-		location: "Oshawa, ON",
+		location: "Toronto, ON",
 		descriptionBullets: [
-			"Decreased 3,000 overtime hours (~$300K/yr) enterprise-wide by engineering Project Management Application, a FastAPI platform that auto-generates 20+ senior-manager and 4+ VP-level reports across 3 organizations from JSON documents in NoSQL blob storage",
-			"Eliminated $500K in legacy licensing and saved ~$700K/yr in overtime by engineering Project Workbench, a project-portfolio tool delivered end to end from stakeholder requirements to production release",
-			"Optimized release time from 3 hours to 10 minutes by designing Azure DevOps CI/CD pipelines that automate testing, PR guarding, and deployment, running on a Docker/Kubernetes platform",
-			"Orchestrated 1,000+ hours of backlog work to completion, earning the Chief Nuclear Officer (CNO) Recognition Award, by identifying and defining key work items for teammates to pick up, while owning production SQL Server databases and .NET services",
+			"Eliminated 3,000+ annual overtime hours (~$300K in labour costs) across 3 organizations by engineering a FastAPI reporting platform that transforms JSON documents from NoSQL blob storage into 24+ automated executive reports",
+			"Saved ~$500K in legacy licensing costs and ~$700K in annual overtime by engineering Project Workbench, a full-stack project-portfolio platform delivered from stakeholder requirements through production deployment",
+			"Optimized deployment time by 94% (3 hours to 10 minutes) by engineering Azure DevOps CI/CD pipelines with automated testing, pull-request validation and Kubernetes deployments",
+			"Increased application throughput by 2.5x and reduced peak-load latency by 35% by implementing horizontal pod autoscaling and optimizing CPU/memory resource allocation on Azure Kubernetes Service (AKS)",
+			"Coordinated 1,000+ hours of backlog work to completion, earning the Chief Nuclear Officer (CNO) Recognition Award, by identifying and defining key work items for teammates to pick up, while owning production SQL Server databases and .NET services",
 		],
 		skills: [
 			{ title: "FastAPI", color: "#009688" },
@@ -27,13 +28,12 @@ export const experiences = [
 	},
 	{
 		company: "Ontario Tech University",
-		position: "Software Developer, Research Fellowship",
+		position: "Software Engineer",
 		period: "May 2023 - Oct 2024",
 		location: "Toronto, ON",
 		descriptionBullets: [
 			"Delivered LingoComics and LangEye, 2 AI-driven learning tools evaluated by 30+ study participants, by hardening experimental AI prototypes into production-style, containerized Node.js/Express REST APIs",
 			"Enabled a 120+ participant study showing a 25% improvement in vocabulary retention by engineering the PostgreSQL schemas, migrations, and MongoDB storage that powered the study data",
-			"Engineered LingoComics, a full-stack TypeScript app where learners co-author stories, turning structured inputs into text and comic-style illustrations through a multi-stage GPT-4-turbo and DALL-E 3 pipeline",
 		],
 		skills: [
 			{ title: "TypeScript", color: "#3178C6" },
@@ -66,12 +66,12 @@ export const experiences = [
 	},
 	{
 		company: "Vialab",
-		position: "Full-Stack Developer",
+		position: "Full-Stack Engineer",
 		period: "May 2021 - Apr 2022",
 		location: "Toronto, ON",
 		descriptionBullets: [
 			"Earned a ~8.7/10 usability rating from 20 learners by engineering LangEye, a 4-language mobile app that turns photos of real-world objects into vocabulary lessons via Google Cloud Vision, an LLM, translation, and text-to-speech",
-			"Protected study sessions from backend failures by monitoring services and usage in Grafana, catching issues before they ever reached participants",
+			"Monitored backend service health and API usage through Grafana dashboards, identifying and resolving production issues before they disrupted research sessions",
 		],
 		skills: [
 			{ title: "React Native", color: "#61DAFB" },

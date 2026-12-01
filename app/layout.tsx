@@ -12,7 +12,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
 	title: "Deval Panchal Portfolio",
-	description: "Software developer building FastAPI, .NET, and React Native products. Projects, publications, experience, and Virtus, a habit-tracking iOS app.",
+	description: "Software engineer building FastAPI, .NET, and React Native products. Projects, publications, experience, and Virtus, a habit-tracking iOS app.",
 };
 
 export default function RootLayout({

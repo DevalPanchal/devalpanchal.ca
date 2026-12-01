@@ -27,11 +27,11 @@ export default function Summary() {
                 animate={isTextInView ? "visible" : "hidden" }
                 variants={FramerAnimations.cardVariant}
             >
-				Software developer with experience across backend platforms, data
+				Software engineer with experience across backend platforms, data
 				engineering, and mobile. At Ontario Power Generation I build FastAPI and
 				.NET applications that have cut thousands of overtime hours and over $1M a
 				year in cost, and run the Azure DevOps pipelines that took releases from 3
-				hours to 10 minutes. Previously a data engineer and a research developer
+				hours to 10 minutes. Previously a data engineer and a research engineer
 				with work published at ACM UIST and ACL BEA, and the solo developer of
 				Virtus, a 5-star habit-tracking app on the App Store.
 			</motion.p>

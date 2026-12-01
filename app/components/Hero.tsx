@@ -9,7 +9,7 @@ import contributions from "../data/github-contributions.json";
 const BG = "#050706";
 const GREEN = "#2dd17a";
 const INK = "#f4f7f4";
-const TITLES = ["Full Stack Engineer", "Software Developer", "Data Engineer", "Mobile / iOS Developer"];
+const TITLES = ["Full Stack Engineer", "Software Engineer", "Data Engineer", "Mobile / iOS Developer"];
 
 export default function Hero() {
 	const [status, setStatus] = useState<"loading" | "ready" | "failed">("loading");

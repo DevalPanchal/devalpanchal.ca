@@ -9,10 +9,10 @@ import {
 	Calendar,
 	User,
 	MapPin,
-	Globe,
-	Languages,
+	BookOpen,
+	Smartphone,
 	Code,
-	Clock,
+	Target,
 } from "lucide-react";
 
 export default function MainSection() {
@@ -108,7 +108,7 @@ export default function MainSection() {
 					<p className="text-muted-foreground">Ontario, Canada</p>
 				</motion.div>
 
-				{/* Language */}
+				{/* Publications */}
 				<motion.div 
                     className="col-span-1 sm:col-span-3 lg:col-span-4 flex flex-col items-start bg-[#1d1d1f] px-6 py-4 gap-2 rounded-md"
                     ref={cardRef5}
@@ -116,12 +116,12 @@ export default function MainSection() {
                     animate={isCardInView5 ? "visible": "hidden"}
                     variants={FramerAnimations.slideInFromRight}
                 >
-					<Languages className="w-6 h-6" />
-					<h2 className="text-4xl pt-5 font-medium">Language</h2>
-					<p className="text-muted-foreground">English</p>
+					<BookOpen className="w-6 h-6" />
+					<h2 className="text-4xl pt-5 font-medium">Publications</h2>
+					<p className="text-muted-foreground">ACM UIST 2024 &amp; ACL BEA 2025</p>
 				</motion.div>
 
-				{/* Born */}
+				{/* Shipped */}
 				<motion.div 
                     className="col-span-1 sm:col-span-3 lg:col-span-3 flex flex-col items-start bg-[#1d1d1f] px-6 py-4 gap-2 rounded-md"
                     ref={cardRef6}
@@ -129,9 +129,9 @@ export default function MainSection() {
                     animate={isCardInView6 ? "visible": "hidden"}
                     variants={FramerAnimations.slideInFromBottom}
                 >
-					<Globe className="w-6 h-6" />
-					<h2 className="text-4xl pt-5 font-medium">Born</h2>
-					<p className="text-muted-foreground">2001</p>
+					<Smartphone className="w-6 h-6" />
+					<h2 className="text-4xl pt-5 font-medium">Shipped</h2>
+					<p className="text-muted-foreground">Virtus, live on the App Store</p>
 				</motion.div>
 
 				{/* Specialization */}
@@ -147,7 +147,7 @@ export default function MainSection() {
 					<p className="text-muted-foreground">FastAPI, .NET, React Native</p>
 				</motion.div>
 
-				{/* Availability */}
+				{/* Focus */}
 				<motion.div 
                     className="col-span-1 sm:col-span-3 lg:col-span-4 flex flex-col items-start bg-[#1d1d1f] px-6 py-4 gap-2 rounded-md"
                     ref={cardRef8}
@@ -155,9 +155,9 @@ export default function MainSection() {
                     animate={isCardInView8 ? "visible": "hidden"}
                     variants={FramerAnimations.slideInFromRight}
                 >
-					<Clock className="w-6 h-6" />
-					<h2 className="text-4xl pt-5 font-medium">Availability</h2>
-					<p className="text-muted-foreground">Evenings & Weekends (EST)</p>
+					<Target className="w-6 h-6" />
+					<h2 className="text-4xl pt-5 font-medium">Focus</h2>
+					<p className="text-muted-foreground">Backend, data &amp; mobile</p>
 				</motion.div>
 			</div>
 		</section>

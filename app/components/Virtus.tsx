@@ -75,7 +75,7 @@ const features = [
 
 const stats = [
 	{ value: "5★", label: "App Store rating" },
-	{ value: "3,500+", label: "App Store impressions" },
+	{ value: "4,500+", label: "App Store impressions" },
 	{ value: "128", label: "Achievements to earn" },
 	{ value: "Crash-free", label: "Monitored with Sentry" },
 ];

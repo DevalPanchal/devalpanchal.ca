@@ -29,7 +29,7 @@ export default function ResumeInfo() {
                 initial="hidden"
                 animate={isSubTitleInView ? "visible" : "hidden" }
                 variants={FramerAnimations.cardVariant}
-            >Software Developer · Backend, Data &amp; Mobile
+            >Software Engineer · ML, Backend, Data &amp; Mobile
             </motion.p>
 			<motion.div
                 ref={linksRef}

@@ -5,18 +5,18 @@ export const skills = {
         ".NET / ASP.NET Core",
         "Node.js",
         "Express",
-        "REST APIs",
-        "Azure AD",
+        "REST API Design",
     ],
     frontend: ["React", "Next.js", "Angular", "React Native"],
     data: ["PostgreSQL", "SQL Server", "MongoDB", "Apache Spark"],
     infra: [
+        "Azure",
         "Docker",
         "Kubernetes",
         "Terraform",
         "Azure DevOps",
         "CI/CD",
-        "Git/GitHub",
+        "Git",
     ],
 };
 
@@ -24,8 +24,8 @@ export const skillCategories: { key: keyof typeof skills; label: string }[] = [
     { key: "languages", label: "Languages" },
     { key: "backend", label: "Backend" },
     { key: "frontend", label: "Frontend" },
-    { key: "data", label: "Databases & Data" },
-    { key: "infra", label: "Infrastructure & DevOps" },
+    { key: "data", label: "Databases & Data Engineering" },
+    { key: "infra", label: "Cloud & Infrastructure" },
 ];
 
 export const education = [
@@ -43,7 +43,7 @@ export const awards = [
         issuer: "Ontario Power Generation",
     },
     {
-        title: "NSERC Research Award",
-        issuer: "Natural Sciences and Engineering Research Council of Canada",
+        title: "NSERC Undergraduate Student Research Award",
+        issuer: "Ontario Tech University",
     },
 ];
